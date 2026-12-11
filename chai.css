@@ -1,0 +1,31 @@
+body{
+    background-color: rgb(234, 224, 212);
+}
+h1{
+    color: rgb(176, 41, 41);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;
+}
+h2{
+    color:rgb(176, 41, 41);
+    font-family:'Times New Roman', Times, serif;
+    line-height: dot;
+}
+ol li::marker{
+    color: rgb(218, 102, 25);
+    font-weight: bold;
+}
+
+ul li::marker{
+    content: "☕";
+}
+#top{
+    color: rgb(127, 13, 13);
+    font-weight: bold;
+}
+#point{
+    font-family:serif;
+}
+hr{
+    border-top: 1px dashed orangered;
+}
